@@ -5,15 +5,18 @@
 <meta property="og:title" content="Navyug Innovations — Dream • Build • Grow">
 <meta property="og:description" content="Live hotel, college, cafe and AI websites built in Raichur. Tap a project to see it live.">
 <meta property="og:image" content="images/venkateshwara-cafe.jpg">
+<link rel="icon" type="image/png" href="images/logo-navyug.png">
+<link rel="apple-touch-icon" href="images/logo-navyug.png">
 <style>
 :root{--pink:#e91e63;--deep:#b01e50;--soft:#fff0f5;--ink:#2b1220}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#fff}
 a{color:inherit}header{position:sticky;top:0;background:#fff;border-bottom:1px solid #ffd3e2;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;z-index:5}
-.logo{font-weight:900;font-size:20px}.logo span{color:var(--pink)}nav a{margin-left:14px;text-decoration:none;font-weight:600;font-size:14px}
+.logo{font-weight:900;font-size:20px;display:flex;align-items:center;gap:10px}.logo span{color:var(--pink)}.logo img{width:42px;height:42px;border-radius:12px;object-fit:cover;display:block;box-shadow:0 6px 16px rgba(11,31,77,.28)}nav a{margin-left:14px;text-decoration:none;font-weight:600;font-size:14px}
 .hero{background:linear-gradient(160deg,#fff,var(--soft));padding:44px 18px 30px;text-align:center;overflow:hidden}
 .hero h1{font-size:clamp(30px,7vw,54px);margin:8px 0;line-height:1.05}.hero h1 span{color:var(--pink)}
 .tag{letter-spacing:3px;font-weight:800;color:var(--deep);font-size:13px}.hero p{max-width:640px;margin:14px auto;color:#5b3a4a}
-.orbit{width:74px;height:74px;margin:0 auto;border:3px solid var(--pink);border-radius:50%;display:grid;place-items:center;font-size:34px;font-weight:900;color:var(--pink);animation:float 3s ease-in-out infinite}
+.hero-logo{width:138px;height:138px;margin:0 auto 16px;border:3px solid #fff;border-radius:32px;object-fit:cover;display:block;box-shadow:0 20px 44px rgba(233,30,99,.28),0 10px 24px rgba(11,31,77,.30);animation:float 3s ease-in-out infinite}
+.footer-logo{width:58px;height:58px;border-radius:16px;object-fit:cover;display:block;margin:0 auto 10px;box-shadow:0 8px 20px rgba(11,31,77,.25)}
 @keyframes float{50%{transform:translateY(-8px) rotate(4deg)}}
 .marquee{white-space:nowrap;overflow:hidden;color:#ffc2d6;font-weight:900;font-size:28px;animation:slide 18s linear infinite}
 @keyframes slide{to{transform:translateX(-50%)}}
@@ -31,10 +34,10 @@ section{padding:34px 18px;max-width:1100px;margin:auto}h2{font-size:28px;margin:
 form{display:grid;gap:10px;max-width:560px}input,select,textarea{padding:13px;border:1px solid #ffb3cc;border-radius:12px;font:inherit;width:100%}
 button{background:var(--pink);color:#fff;border:0;padding:14px;border-radius:999px;font-weight:900;font-size:16px;cursor:pointer}
 footer{background:var(--soft);text-align:center;padding:26px 18px;color:#5b3a4a}
-@media(max-width:560px){nav{display:none}}
+@media(max-width:560px){nav{display:none}.logo{font-size:17px}.logo img{width:38px;height:38px}.hero-logo{width:122px;height:122px}}
 </style></head><body>
-<header><div class="logo">NAVYUG <span>INNOVATIONS</span></div><nav><a href="#work">Live Work</a><a href="#services">Services</a><a href="#team">Team</a><a href="#contact">Contact</a></nav></header>
-<div class="hero"><div class="orbit">N</div><div class="tag">DREAM • BUILD • GROW</div>
+<header><div class="logo"><img src="images/logo-navyug.png" alt="Navyug Innovations logo">NAVYUG&nbsp;<span>INNOVATIONS</span></div><nav><a href="#work">Live Work</a><a href="#services">Services</a><a href="#team">Team</a><a href="#contact">Contact</a></nav></header>
+<div class="hero"><img class="hero-logo" src="images/logo-navyug.png" alt="Navyug Innovations logo"><div class="tag">DREAM • BUILD • GROW</div>
 <h1>Websites your customers<br><span>can open &amp; trust</span></h1>
 <p>Hotel, school, college and business websites — plus AI applications — designed and developed by the Founders &amp; team in Raichur. Every project below is real work; tap to see it live.</p>
 <a class="btn" href="#work">See Live Work</a><a class="btn ghost" href="https://wa.me/916362153234?text=Hello%20Navyug%20Innovations%2C%20I%20want%20a%20website%20for%20my%20business.">WhatsApp Us</a>
@@ -62,7 +65,7 @@ footer{background:var(--soft);text-align:center;padding:26px 18px;color:#5b3a4a}
 <textarea name="msg" placeholder="Anything you want to tell us (optional)"></textarea><button type="submit">Send on WhatsApp</button></form>
 <p>Call / WhatsApp: <a href="tel:+916362153234"><b>63621 53234</b></a> · Instagram: <a href="https://www.instagram.com/mr_darshan._18"><b>@mr_darshan._18</b></a></p></section>
 
-<footer><b>Navyug Innovations</b> — Dream • Build • Grow<br>Designed &amp; developed by the Founders &amp; team · Raichur</footer>
+<footer><img class="footer-logo" src="images/logo-navyug.png" alt="Navyug Innovations logo"><b>Navyug Innovations</b> — Dream • Build • Grow<br>Designed &amp; developed by the Founders &amp; team · Raichur</footer>
 <script>
 const projects=[
 ["Dheemahi Therapy and Schooling Academy","images/dheemahi.jpg","Bilingual (English/Kannada) academy website with photo slider, gallery and admissions content for an occupational-therapy and schooling academy in Raichur.","https://www.dheemahischoolingacademy.in/"],
