@@ -1,0 +1,8 @@
+{
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "Navyug Innovations",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "premium-digital-web-development-agency-portfolio"
+}

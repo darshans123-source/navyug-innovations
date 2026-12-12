@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px; --text-xs--line-height: 16px;
+  --text-sm: 14px; --text-sm--line-height: 20px;
+  --text-base: 16px; --text-base--line-height: 24px;
+  --text-lg: 18px; --text-lg--line-height: 28px;
+  --text-xl: 20px; --text-xl--line-height: 28px;
+  --text-2xl: 24px; --text-2xl--line-height: 32px;
+  --text-3xl: 30px; --text-3xl--line-height: 38px;
+  --text-4xl: 36px; --text-4xl--line-height: 42px;
+  --text-5xl: 48px; --text-5xl--line-height: 54px;
+  --font-display: "Plus Jakarta Sans", "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Ultra white & pink — the owner's chosen theme (2026-12-11). Pink only:
+   deep rose accent, blush surfaces, plum text. Light in both modes. */
+:root {
+  color-scheme: light;
+  --bg: #fff7fa;
+  --bg-2: #fff0f5;
+  --surface: #ffffff;
+  --surface-strong: #fff0f5;
+  --plum: #3d0a24;
+  --plum-2: #571233;
+  --text: #2b0a1a;
+  --dim: #6d4057;
+  --dim-2: #96617c;
+  --border: #f8d7e5;
+  --border-strong: #f3b8d0;
+  --accent: #db2777;
+  --on-accent: #ffffff;
+  --accent-strong: #be185d;
+  --accent-ink: #ffffff;
+  --accent-2: #ec4899;
+  --accent-soft: #fdf2f8;
+  --danger: #b42318;
+  --ok: #027a48;
+  --radius: 18px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-strong);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+::selection { background: #fbcfe8; color: #831843; }
+.font-display { font-family: var(--font-display); letter-spacing: -0.02em; }
+
+.glass {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 10px rgba(219, 39, 119, 0.05);
+}
+.glass-strong {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 16px 40px rgba(190, 24, 93, 0.12);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #ec4899 0%, #db2777 55%, #be185d 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(219, 39, 119, 0.35);
+  transition: filter 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+.btn-primary:hover { filter: brightness(1.07); box-shadow: 0 14px 30px rgba(219, 39, 119, 0.42); }
+.btn-primary:active { transform: scale(0.98); }
+
+.btn-ghost {
+  background: #ffffff;
+  border: 1px solid var(--border-strong);
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+.btn-ghost:hover { background: var(--accent-soft); border-color: var(--accent-2); }
+.btn-ghost:active { transform: scale(0.98); }
+
+.card-hover { transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease; }
+.card-hover:hover {
+  transform: translateY(-5px);
+  border-color: var(--border-strong);
+  box-shadow: 0 20px 40px rgba(190, 24, 93, 0.16);
+}
+.project-img { transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.card-hover:hover .project-img { transform: scale(1.05); }
+
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1); }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+@keyframes pulse-dot {
+  0% { box-shadow: 0 0 0 0 rgba(2, 122, 72, 0.4); }
+  70% { box-shadow: 0 0 0 7px rgba(2, 122, 72, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(2, 122, 72, 0); }
+}
+.pulse-dot { animation: pulse-dot 2.4s ease-out infinite; }
+.process-line { transform-origin: left center; }
+
+/* ---- Navyug motion ---- */
+@keyframes navyug-float {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-7px) rotate(1.5deg); }
+}
+.navyug-float { animation: navyug-float 4.5s ease-in-out infinite; }
+
+@keyframes navyug-orbit { to { transform: rotate(360deg); } }
+.navyug-orbit { animation: navyug-orbit 14s linear infinite; }
+.navyug-orbit-rev { animation: navyug-orbit 22s linear infinite reverse; }
+
+@keyframes navyug-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(28px, -22px) scale(1.08); }
+  66% { transform: translate(-20px, 16px) scale(0.95); }
+}
+.navyug-drift { animation: navyug-drift 11s ease-in-out infinite; }
+.navyug-drift-slow { animation: navyug-drift 16s ease-in-out infinite reverse; }
+
+@keyframes navyug-marquee { to { transform: translateX(-50%); } }
+.navyug-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: navyug-marquee 26s linear infinite;
+}
+.navyug-marquee:hover .navyug-marquee-track { animation-play-state: paused; }
+
+@keyframes navyug-shine { to { background-position: 200% center; } }
+.navyug-shine-text {
+  background: linear-gradient(100deg, #be185d 20%, #f472b6 40%, #db2777 55%, #be185d 75%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: navyug-shine 5s linear infinite;
+}
+
+@keyframes navyug-kenburns {
+  from { transform: scale(1.08); }
+  to { transform: scale(1); }
+}
+.navyug-kenburns { animation: navyug-kenburns 2.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+.field {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: #ffffff;
+  padding: 0.72rem 1rem;
+  font-size: 0.95rem;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.field::placeholder { color: var(--dim-2); }
+.field:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(219, 39, 119, 0.18); }
+select.field option { background: #ffffff; color: var(--text); }
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pulse-dot, .navyug-float, .navyug-orbit, .navyug-orbit-rev,
+  .navyug-drift, .navyug-drift-slow, .navyug-marquee-track,
+  .navyug-shine-text, .navyug-kenburns { animation: none !important; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .card-hover, .btn-primary, .btn-ghost, .project-img { transition: none; }
+  .card-hover:hover .project-img { transform: none; }
+}
