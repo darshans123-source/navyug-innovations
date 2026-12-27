@@ -23,6 +23,7 @@ Navyug Innovation Lab is an IT company and training lab based in Raichur, Karnat
 - Garuda Hotel, Raichur — demo on request
 - AegisAI Emergency AI Bot — https://emergency-ai-bot.vercel.app/splash
 - KrishiSmart AI — https://krishismart-ai-by-darshan.vercel.app/
+- C MART Raichur — https://c-mart-raichur.vercel.app/
 
 ## Contact
 - Website: https://navyug-innovations.vercel.app/

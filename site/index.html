@@ -55,7 +55,7 @@ footer{background:var(--soft);text-align:center;padding:26px 18px;color:#5b3a4a}
 <a class="btn" href="#work">See Live Work</a><a class="btn ghost" href="https://wa.me/916362153234?text=Hello%20Navyug%20Innovation%20Lab%2C%20I%20want%20a%20website%20for%20my%20business.">WhatsApp Us</a>
 <div class="marquee">NAVYUG • NAVYUG • NAVYUG • NAVYUG • NAVYUG • NAVYUG • NAVYUG • NAVYUG •&nbsp;</div></div>
 
-<section id="work"><h2>Our <span>Live Work</span></h2><p class="sub">7 done projects, in order. Green LIVE means the real site opens on tap.</p><div class="grid" id="projects"></div></section>
+<section id="work"><h2>Our <span>Live Work</span></h2><p class="sub">8 done projects, in order. Green LIVE means the real site opens on tap.</p><div class="grid" id="projects"></div></section>
 
 <section id="services"><h2>What we <span>build</span></h2><p class="sub">Simple, fast, phone-first — made for your customers.</p><div class="svc">
 <div><b>Hotel, Restaurant &amp; Business Websites</b><p>Menus with real prices and photos, WhatsApp ordering and enquiry paths.</p></div>
@@ -96,7 +96,8 @@ const projects=[
 ["SRK Fashion World & Gift Articles","images/srk-fashion.jpg","1-gram gold imitation jewellery, Monalisa beads and gifts — real shop photos, gallery and WhatsApp enquiries.","https://srk-fashion-world.edgeone.dev/"],
 ["Garuda Hotel, Raichur","images/garuda-hotel.jpg","Pure-veg tiffin and meals with real food photos and the full menu. Demo shown on request.",null],
 ["AegisAI — Emergency AI Bot","images/aegisai.jpg","Emergency decision-support with four specialist agents, voice interaction and four languages.","https://emergency-ai-bot.vercel.app/splash"],
-["KrishiSmart AI","images/krishismart.jpg","Smart farming platform: AI copilot in English, Kannada and Hindi, 88-crop catalogue and government schemes flow.","https://krishismart-ai-by-darshan.vercel.app/"]];
+["KrishiSmart AI","images/krishismart.jpg","Smart farming platform: AI copilot in English, Kannada and Hindi, 88-crop catalogue and government schemes flow.","https://krishismart-ai-by-darshan.vercel.app/"],
+["C MART Raichur","images/c-mart.jpg","Online shopping mart for Raichur — Blinkit-style categories, product search, cart and prepaid UPI ordering with delivery across Raichur city limits.","https://c-mart-raichur.vercel.app/"]];
 document.getElementById('projects').innerHTML=projects.map(p=>`<article class="card"><img src="${p[1]}" alt="${p[0]}"><div>${p[3]?'<span class="live">● LIVE</span>':'<span class="live">DEMO ON REQUEST</span>'}<h3>${p[0]}</h3><p>${p[2]}</p>${p[3]?`<a class="visit" href="${p[3]}" target="_blank" rel="noopener">Visit Live Site →</a>`:`<a class="visit" href="https://wa.me/916362153234?text=Hello%2C%20please%20show%20me%20the%20Garuda%20Hotel%20website%20demo.">Ask for Demo →</a>`}</div></article>`).join('');
 document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
 const t=`Hello Navyug Innovations, I want a website.%0AName: ${encodeURIComponent(f.get('name'))}%0ABusiness: ${encodeURIComponent(f.get('business'))}%0AType: ${encodeURIComponent(f.get('type'))}%0A${encodeURIComponent(f.get('msg')||'')}`;
