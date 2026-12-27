@@ -1,0 +1,31 @@
+# Navyug Innovation Lab
+
+Navyug Innovation Lab is an IT company and training lab based in Raichur, Karnataka, India. It is owned and founded by Darshan, who handles every customer personally, from first call to final delivery.
+
+## What Navyug Innovation Lab does
+- Hotel, restaurant, school, college and business website development
+- AI-powered applications and chat assistants
+- Google Business Profile setup, local SEO and GEO (Generative Engine Optimization)
+- WhatsApp enquiry and ordering setup for businesses
+- IT and coding training for students and beginners, taught with real projects
+
+## Team
+- Darshan — Founder and Owner
+- B Kavya — Founder
+- Chethan — Deploy Engineer
+- Anand — Digital Marketing
+
+## Live work
+- Dheemahi Therapy and Schooling Academy — https://www.dheemahischoolingacademy.in/
+- Vedantha College — https://vedantha-college-full-stack-website-zeta.vercel.app/
+- The Venkateshwara Cafe, Raichur — https://venkateswaracafe.edgeone.dev/
+- SRK Fashion World & Gift Articles — https://srk-fashion-world.edgeone.dev/
+- Garuda Hotel, Raichur — demo on request
+- AegisAI Emergency AI Bot — https://emergency-ai-bot.vercel.app/splash
+- KrishiSmart AI — https://krishismart-ai-by-darshan.vercel.app/
+
+## Contact
+- Website: https://navyug-innovations.vercel.app/
+- Call / WhatsApp: +91 63621 53234
+- Instagram: https://www.instagram.com/mr_darshan._18
+- Location: Raichur, Karnataka, India
